@@ -1,3 +1,11 @@
+# Blake added
+
+# Product Catelog API
+
+- running python app.py local host:5555
+- /products
+- /products?category/typing
+- /products/ID
 
 # Module Lab: Building RESTful GET APIs with Flask
 
@@ -136,15 +144,19 @@ Test your endpoints using your browser, Postman, or curl:
 ## Considerations
 
 **1. Input Validation**
+
 - Handle invalid query parameters or IDs with a clear error message.
 
 **2. Case Sensitivity in Filtering**
+
 - Normalize both category input and stored data to avoid mismatches.
 
 **3. Consistent Response Structure**
+
 - Ensure all responses follow the same JSON format.
 
 **4. Modular Code**
+
 - Keep logic clean and organized. As your API grows, consider separating routes into blueprints and data into separate modules.
 
 ---
@@ -156,6 +168,6 @@ After completing this lab, you will:
 ✅ Understand RESTful GET route structure  
 ✅ Build routes that serve both collections and single resources  
 ✅ Use query strings to filter results  
-✅ Return structured JSON and meaningful HTTP responses  
+✅ Return structured JSON and meaningful HTTP responses
 
 This lays the foundation for full CRUD APIs in the next module.
